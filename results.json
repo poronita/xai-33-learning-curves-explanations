@@ -1,0 +1,27 @@
+[
+  {
+    "rows_used": 50,
+    "agreement_with_full": 0.7934,
+    "spread": 0.0476
+  },
+  {
+    "rows_used": 100,
+    "agreement_with_full": 0.8983,
+    "spread": 0.0123
+  },
+  {
+    "rows_used": 200,
+    "agreement_with_full": 0.8892,
+    "spread": 0.0216
+  },
+  {
+    "rows_used": 300,
+    "agreement_with_full": 0.9269,
+    "spread": 0.0067
+  },
+  {
+    "rows_used": 450,
+    "agreement_with_full": 0.9479,
+    "spread": 0.01
+  }
+]
